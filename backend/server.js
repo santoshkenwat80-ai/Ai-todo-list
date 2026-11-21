@@ -19,7 +19,7 @@ const app = express();
 // Enable CORS — allow requests from our frontend
 app.use(
   cors({
-    origin: process.env.CLIENT_URL || "http://localhost:5173",
+    origin: process.env.CLIENT_URL || "https://ai-todo-list-eok4.vercel.app",
     credentials: true,
   })
 );
